@@ -1,80 +1,89 @@
 /* ============================================================
-   EDIT THIS BLOCK. Everything on the page is generated from it.
-   All content below is SAMPLE content: replace every line,
-   including the [bracketed] numbers, before you publish.
+   EDIT THIS FILE to update the site. Everything on the page is
+   generated from the object below.
    ============================================================ */
 const P = {
-  name: "Your Name",
-  handle: "yourname",
-  role: "Robotics and software engineer",
-  location: "City, Country",
-  intro: "I build the software that makes robots useful: perception, planning, and the firmware underneath them.",
+  name: "Niki Natt",
+  handle: "nikinatt",
+  role: "Robotics and autonomy software engineer",
+  location: "Arizona, USA",
+  intro: "I build autonomy software for robots and drones: navigation, perception, and the systems that connect them to flight and drive hardware.",
   about: [
-    "Write two or three sentences about what you work on and what you care about in your engineering.",
-    "Add one more about what you are looking for next, or what you are learning right now."
+    "I work on autonomy for robots and drones, from ROS navigation and SLAM to connecting companion computers to flight controllers over MAVLink. Recent work includes an autonomous drone at Axon's New Ventures Labs and a navigation stack for a Leo Rover at ASU's HEART AI Lab.",
+    "I also lead the programming and electrical teams on a FIRST Robotics Competition team, and I wrote and presented research on combining spatial models with PDDL-based task planning."
   ],
-  email: "you@example.com",
-  openTo: "Open to robotics software roles and well-defined side projects.",
+  email: "nikinatt27@gmail.com",
+  openTo: "Open to robotics and autonomy software opportunities.",
   links: [
-    { label: "GitHub", url: "https://github.com/yourname" },
-    { label: "LinkedIn", url: "https://www.linkedin.com/in/yourname" }
+    { label: "GitHub", url: "https://github.com/nikinatt" },
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/niki-natt-42055635b/" }
   ],
   projects: [
     {
-      slug: "rover-nav", title: "rover-nav: autonomous indoor rover", year: "2025", status: "shipped",
-      summary: "A differential-drive rover that maps a building and navigates it without supervision.",
+      slug: "autonomous-drone", title: "Autonomous drone, Axon New Ventures Labs", year: "2026", status: "completed",
+      summary: "Worked with a team to design, build and program an autonomous drone for real-world defense applications.",
       highlights: [
-        "ROS 2 and Nav2 on a Jetson, with a custom base controller on an STM32",
-        "Fused wheel odometry, IMU and 2D lidar with an EKF; drift down from [X] cm to [Y] cm",
-        "Ran [N] hours of unattended runs in simulation before hardware tests"
+        "Integrated a Pixhawk flight controller with a Jetson Orin Nano companion computer over MAVLink",
+        "Implemented the ROS-based software architecture for autonomous navigation",
+        "Built a vision-processing web app that ingests floor models, generates spatial representations, and simulates autonomous path planning",
+        "Wrote a real-time automated testing dashboard in Rust for telemetry monitoring"
       ],
-      tags: ["ROS 2", "C++", "Nav2", "SLAM", "STM32"],
-      links: [{ label: "source", url: "https://github.com/yourname/rover-nav" }, { label: "demo video", url: "https://example.com" }]
+      tags: ["ROS", "MAVLink", "Pixhawk", "Jetson Orin Nano", "Rust"],
+      links: []
     },
     {
-      slug: "arm-planner", title: "arm-planner: pick-and-place motion planning", year: "2024", status: "shipped",
-      summary: "Collision-aware motion planning for a 6-DOF arm sorting parts from a moving conveyor.",
+      slug: "leo-rover-nav", title: "Leo Rover navigation and PDDL planning research", year: "2025", status: "completed",
+      summary: "Navigation and drive subsystems for a Leo Rover at ASU's HEART AI Lab, plus a research paper on adaptive planning.",
       highlights: [
-        "MoveIt 2 pipeline with a custom cost function for smoother joint trajectories",
-        "Cycle time cut from [X] s to [Y] s per pick"
+        "Built navigation and drive subsystems in ROS with C++, tested in Gazebo simulation",
+        "Integrated Arducam cameras, a Raspberry Pi 5 and LiDAR for SLAM mapping, perception and localization",
+        "Wrote “Integrating Spatial Models and PDDL-Based Planning for Adaptive Robotic Navigation” and presented it at the Southwest Robotics Symposium (45% acceptance rate)"
       ],
-      tags: ["MoveIt 2", "C++", "Python", "Gazebo"],
-      links: [{ label: "source", url: "https://github.com/yourname/arm-planner" }]
+      tags: ["ROS", "C++", "Gazebo", "SLAM", "LiDAR", "PDDL"],
+      links: []
     },
     {
-      slug: "motor-fw", title: "motor-fw: brushless motor controller firmware", year: "2024", status: "in progress",
-      summary: "Field-oriented control firmware for a compact BLDC driver board, with a CAN interface for robot joints.",
+      slug: "frc-robot", title: "FRC competition robots, Sabercat Robotics", year: "2023 to now", status: "in progress",
+      summary: "Competition robots for the FIRST Robotics Competition, as team captain and lead for electrical and programming.",
       highlights: [
-        "Current loop running at [N] kHz on a Cortex-M4",
-        "Bench-tested torque control against a dynamometer"
+        "Led 20+ students in designing, building and programming the robots; qualified for the World Championship in 2024 and 2025",
+        "Wrote Java subsystems and autonomous routines with WPILib, using PID control, feedforward and sensor feedback",
+        "Set up PhotonVision on an Orange Pi for AprilTag vision, localization and field-relative positioning",
+        "Led the robot wiring: CAN network, sensors and power distribution"
       ],
-      tags: ["C", "FOC", "CAN", "RTOS"],
-      links: [{ label: "source", url: "https://github.com/yourname/motor-fw" }]
+      tags: ["Java", "WPILib", "PhotonVision", "AprilTags", "PID", "CAN"],
+      links: []
     },
     {
-      slug: "fleet-dash", title: "fleet-dash: robot telemetry dashboard", year: "2023", status: "shipped",
-      summary: "A web dashboard that streams live state, logs and battery data from a small fleet of robots.",
+      slug: "picture-aac", title: "Picture-Based AAC app", year: "2026", status: "completed",
+      summary: "An AI-powered communication app for nonverbal children, built with occupational therapists at the Southwest Autism Research and Resource Center (SARRC).",
       highlights: [
-        "WebSocket bridge from ROS 2 topics to the browser",
-        "Used daily by [N] people to debug field runs"
+        "Combines picture-based communication with machine learning models that analyze interaction data and generate personalized interfaces",
+        "Piloted in a school setting with Scottsdale Unified School District's Special Education Services"
       ],
-      tags: ["TypeScript", "React", "WebSockets", "Docker"],
-      links: [{ label: "source", url: "https://github.com/yourname/fleet-dash" }]
+      tags: ["machine learning", "AAC", "accessibility"],
+      links: []
     }
   ],
   skills: [
-    { group: "languages", items: ["C++", "Python", "C", "Rust", "TypeScript"] },
-    { group: "robotics", items: ["ROS 2", "Nav2", "MoveIt 2", "SLAM", "Kalman filtering", "motion planning"] },
-    { group: "embedded", items: ["STM32", "CAN", "I2C / SPI", "RTOS", "board bring-up"] },
-    { group: "tooling", items: ["Linux", "Git", "Docker", "CI", "Gazebo", "Foxglove"] }
+    { group: "languages", items: ["Python", "Java", "C++", "Rust", "HTML"] },
+    { group: "robotics", items: ["ROS 1", "ROS 2", "SLAM", "PID control", "feedforward control", "AprilTags", "PhotonVision", "MAVLink", "QGroundControl", "PDDL planning"] },
+    { group: "hardware", items: ["NVIDIA Jetson Orin Nano", "Orange Pi", "Raspberry Pi", "Pixhawk", "LiDAR", "Arducam", "sensor integration"] },
+    { group: "tooling", items: ["Git and GitHub", "Linux", "Bash", "Gazebo", "RViz", "WPILib", "PathPlanner", "VS Code", "SolidWorks"] }
   ],
   log: [
-    { when: "2023 to now", role: "Robotics Software Engineer", org: "Company Name",
-      points: ["Describe one thing you shipped and what changed because of it.", "Describe one system you own end to end."] },
-    { when: "2021 to 2023", role: "Software Engineer", org: "Company Name",
-      points: ["Describe the work that moved you toward robotics."] },
-    { when: "2017 to 2021", role: "B.S. in Mechatronics", org: "University Name",
-      points: ["Capstone, lab, or team project worth naming."] }
+    { when: "Starts Jan 2027", role: "Software Engineering Intern", org: "Spektreworks",
+      points: ["Autonomous drone software for aerospace applications.", "Computer vision and perception algorithms for dynamic environments."] },
+    { when: "June to July 2026", role: "Robotics Intern", org: "Axon Enterprises, New Ventures Labs",
+      points: ["Built and programmed an autonomous drone with a small team; details under projects."] },
+    { when: "June to Dec 2025", role: "Robotics Intern", org: "HEART AI Lab, Arizona State University",
+      points: ["Navigation, SLAM and drive software for a Leo Rover.", "Research paper presented at the Southwest Robotics Symposium."] },
+    { when: "Aug 2023 to now", role: "Team Captain, Electrical and Programming Lead", org: "Sabercat Robotics",
+      points: ["Lead a 20+ student FIRST Robotics Competition team; mentor teammates in programming and electrical."] },
+    { when: "Aug 2023 to now", role: "President", org: "Math Club",
+      points: ["Lead a 30+ student team for the National Math League and the American Mathematics Competitions (AMC).", "Tutor peers across math levels."] },
+    { when: "Education", role: "Advanced coursework", org: "AP and college level",
+      points: ["AP Computer Science A, AP Physics 1 and 2, AP Calculus BC.", "Calculus 3 / Differential Equations Honors and Elementary Linear Algebra."] }
   ]
 };
 /* ============================ end of editable block ============================ */

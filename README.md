@@ -6,8 +6,7 @@ Plain HTML, CSS and JavaScript: no build step, no dependencies.
 ## Edit your content
 
 Open `js/data.js`. Every name, project, skill and job on the page is generated
-from that one file. All of it is **sample content**: replace everything,
-including the `[X]`, `[Y]` and `[N]` placeholders, before you publish.
+from that one file. Edit it, save, and the page updates.
 
 ## Run it locally
 

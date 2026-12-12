@@ -92,7 +92,7 @@ const cmds = {
     ];
   },
   skills: () => P.skills.map(s => `<span class="cyan">${esc(s.group.padEnd(10))}</span>${s.items.map(esc).join(", ")}`),
-  log: () => P.log.map(e => `<span class="dim">${esc(e.when.padEnd(14))}</span>${esc(e.role)}, ${esc(e.org)}`),
+  log: () => P.log.map(e => `<span class="dim">${esc(e.when.padEnd(18))}</span>${esc(e.role)}, ${esc(e.org)}`),
   contact: () => [
     `<a href="mailto:${esc(P.email)}">${esc(P.email)}</a>`,
     P.links.map(ext).join("   ")
