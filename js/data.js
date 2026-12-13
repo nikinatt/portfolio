@@ -24,11 +24,9 @@ const P = {
       summary: "Worked with a team to design, build and program an autonomous drone for real-world defense applications.",
       highlights: [
         "Integrated a Pixhawk flight controller with a Jetson Orin Nano companion computer over MAVLink",
-        "Implemented the ROS-based software architecture for autonomous navigation",
-        "Built a vision-processing web app that ingests floor models, generates spatial representations, and simulates autonomous path planning",
-        "Wrote a real-time automated testing dashboard in Rust for telemetry monitoring"
+        "Implemented the ROS-based software architecture for autonomous navigation"
       ],
-      tags: ["ROS", "MAVLink", "Pixhawk", "Jetson Orin Nano", "Rust"],
+      tags: ["ROS", "MAVLink", "Pixhawk", "Jetson Orin Nano"],
       links: []
     },
     {
@@ -40,7 +38,7 @@ const P = {
         "Wrote “Integrating Spatial Models and PDDL-Based Planning for Adaptive Robotic Navigation” and presented it at the Southwest Robotics Symposium (45% acceptance rate)"
       ],
       tags: ["ROS", "C++", "Gazebo", "SLAM", "LiDAR", "PDDL"],
-      links: []
+      links: [{ label: "read the paper (PDF)", url: "papers/spatial-models-pddl-planning.pdf" }]
     },
     {
       slug: "frc-robot", title: "FRC competition robots, Sabercat Robotics", year: "2023 to now", status: "in progress",

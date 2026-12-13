@@ -40,4 +40,5 @@ index.html        page structure
 css/style.css     all styling
 js/data.js        your content (edit this)
 js/main.js        rendering and the terminal
+papers/           PDFs linked from the site
 ```
